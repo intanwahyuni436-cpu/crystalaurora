@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kawaii Paws Studio Shop</title>
+
+<style>
+
+
+body            {
+                    margin:0;
+                    font-family:Poppins, sans-serif;
+                    background:#fff0f5;
+                    color:#333;
+                }
+
+header          {
+                    background:linear-gradient(135deg,#b4d3e6,#ffc0cb);
+                    padding:60px 20px;
+                    text-align:center;
+                    color:white;
+                    font-family:'Times New Roman', Times, serif;
+                }
+
+header h1       {
+                    font-size:3rem;
+                    margin:0
+                }
+header p        {
+                    margin:10px 0
+                }
+
+header img {
+  max-width: 100%;
+  height: auto;
+}
+
+button          {
+                    background:#ff69b4;
+                    color:white;
+                    border:none;
+                    padding:12px 20px;
+                    border-radius:20px;
+                    cursor:pointer;
+                    transition: background 0.2s;
+                }
+button:hover    {
+                    background: #ff1493;
+                }
+.button:active  {
+                    transform: scale(0.9);
+                }
+section         {
+                    padding:50px 20px
+                }
+.container      {
+                    max-width:1100px;
+                    margin:auto;
+                }
+.grid           {
+                    display:grid;
+                    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+                    gap:25px
+                }
+.card           {
+                    background:white;
+                    border-radius:20px;
+                    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+                    overflow:hidden;
+                    text-align:center;
+                    transition: transform 0.3s, box-shadow 0.3s;
+                    animation: float 3s ease-in-out infinite;
+                }
+.card img       {
+                    width:50%;
+                    height50%;
+                    object-fit:fill;
+                    border-radius: 15px;
+                }
+.card:hover     {
+                    transform: translateY(-10px);
+                    box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+                }
+                
+.price          {
+                    color:#ff69b4;
+                    font-weight:bold
+                }
+.badge          {
+                    background:#ff69b4;
+                    color:white;
+                    padding:5px 10px;
+                    border-radius:10px;
+                    font-size:12px;
+                    display:inline-block;
+                    margin:5px
+                }
+footer          {
+                    text-align:center;
+                    padding:30px;
+                    color:#888
+                    
+                }
+
+
+/* RESPONSIVE KHUSUS HP */
+@media (max-width: 768px) {
+
+  header {
+    padding: 30px 10px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  header h3 {
+    font-size: 14px;
+  }
+
+  button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  section {
+    padding: 30px 10px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .card img {
+    width: 70%;
+  }
+
+  h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .banner {
+    padding: 20px;
+  }
+
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* FADE IN */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* SPARKLE */
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  width: 10px;
+  height: 10px;
+  background: pink;
+  border-radius: 50%;
+  animation: sparkle 1s linear forwards;
+}
+
+@keyframes sparkle {
+  to {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="gambar/banner.png">
+    <br><br>
+    <br><br>
+    <h2>🌸 Kawaii Paws Studio Shop 🌸</h2>
+    <p>Soft • Cute • Aesthetic digital products • Instant Download 💕</p>
+    <button onclick="document.getElementById('shop').scrollIntoView()">Shop Now 💖</button>
+</header>
+
+<section id="shop">
+    <div class="container">
+    <h2>✨ Featured Products ✨</h2>
+    <div class="grid">
+
+    <div class="card">
+    <img src="gambar/kucing1.png">
+    <h3>Kawaii Sticker Pack 🐱</h3>
+    <p class="price">$5</p>
+    <span class="badge">Best Seller</span>
+    <br><br>
+    <a href="https://gumroad.com"><button>Buy on Gumroad</button></a>
+    <a href="https://www.etsy.com/shop/KawaiiPawsStudioShop"><button>Buy on Etsy shop</button></a>
+    <br><br>
+    </div>
+
+    <div class="card">
+    <img src="gambar/donutcat.png">
+    <h3>Instagram Templates 📱</h3>
+    <p class="price">$12</p>
+    <span class="badge">Trending</span>
+    <br><br>
+    <a href="https://gumroad.com"><button>Buy on Gumroad</button></a>
+    <a href="https://www.etsy.com/shop/KawaiiPawsStudioShop"><button>Buy on Etsy shop</button></a>
+    <br><br>
+    </div>
+
+    <div class="card">
+    <img src="gambar/kucing2.png">
+    <h3>Coloring Book 🎨</h3>
+    <p class="price">$9</p>
+    <span class="badge">Popular</span>
+    <br><br>
+    <a href="https://gumroad.com"><button>Buy on Gumroad</button></a>
+    <a href="https://www.etsy.com/shop/KawaiiPawsStudioShop"><button>Buy on Etsy shop</button></a>
+    <br><br> 
+    </div>
+
+    </div>
+    </div>
+</section>
+
+
+<section>
+    <div class="container">
+    <h2>📂 Categories</h2>
+    <div class="grid">
+    <div class="card"><h3>🎀 Stickers</h3></div>
+    <div class="card"><h3>📱 Templates</h3></div>
+    <div class="card"><h3>📔 Planners</h3></div>
+    <div class="card"><h3>🎨 Coloring Books</h3></div>
+    <div class="card"><h3>💌 Printable Art</h3></div>
+    <div class="card"><h3>💼 Business Tools</h3></div>
+    <div class="card"><h3>🧸 Educational Pack</h3></div>
+    <div class="card"><h3>🎁 Mega Pack</h3></div>
+    </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+    <h2>🎁 Special Offer</h2>
+    <p>Buy 2 Get 1 FREE 💖 Limited Time Only!</p>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+    <h2>📢 Announcement</h2>
+<p>👋 Share & connect @crystalaurora99_</p>
+<p>🙏 Thank you for supporting us 💕</p>
+
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+    <h2>💌 Get Freebies</h2>
+    <p>Enter your email to get FREE cute stickers!</p>
+    <input type="email" placeholder="Your email">
+    <button>Get Now</button>
+    </div>
+</section>
+
+
+<section>
+    <div class="container">
+    <h2>👩‍🎨 About Kawaii Paws Studio Shop</h2>
+    <p>Hi! I'm the creator behind this little creative shop. I have always loved art, creativity, and beautiful design. What started as a simple hobby slowly grew into a passion for creating digital products that help others bring their ideas to life.</p>
+    <p>Our shop was created from a passion for creativity and design. We believe that beautiful designs can inspire people and make everyday projects more enjoyable.</p>
+    <p>Every product in our shop is carefully designed with attention to detail, combining aesthetic style with practical use. Our goal is to create digital products that are not only beautiful but also easy to use and accessible for everyone.</p>
+    <p>Whether you are a creator, a small business owner, or someone who simply loves beautiful designs, we hope our products help bring your ideas to life.</p>
+    <p>Thank you for visiting our shop and supporting independent creators. Your support means the world to us.</p>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+    <h2>⭐ Testimonials</h2>
+    <p>⭐⭐⭐⭐⭐</p>
+    <p>👤 @lilyjournals.co</p>
+    <p>“I honestly didn’t expect the quality to be THIS good 😭💖 The stickers are super cute and high resolution. I use them for my digital planner and they make everything look so aesthetic. Definitely coming back for more!”</p>
+    <p>⭐⭐⭐⭐⭐</p>
+    <p>👤 @nourishwithhana</p>
+    <p>“These Canva templates saved me so much time! Everything is already designed beautifully, I just edited the text and posted. My Instagram looks way more professional now ✨ Highly recommended for small business owners!”</p>
+    <p>⭐⭐⭐⭐⭐</p>
+    <p>👤 @mama.creative.life</p>
+    <p>“Bought the coloring book for my daughter and she LOVES it 🥹💕 The drawings are adorable and easy to color. We even printed multiple copies. Totally worth it!”</p>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+    <h2>❌ Cancellations </h2>
+    <p>Cancellations: not accepted</p>
+    <p>Please contact the seller if you have any problems with your order.</p>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+    <h2>❓ FAQ</h2>
+    <p><b>How to download?</b> After purchase, you'll get instant access.</p>
+    <p><b>File format?</b> PDF, JPG, PNG, Canva editable.</p>
+    <p><b>Sizing details</b> </p>
+        <p>All of our digital products are provided in the following standard sizes:
+<br><br>
+A4 (210 × 297 mm / 8.27 × 11.69 in)
+<br>
+A5 (148 × 210 mm / 5.83 × 8.27 in)
+<br>
+US Letter (8.5 × 11 in / 215.9 × 279.4 mm)
+<br><br>
+These sizes are ready to print and compatible with most printers. If you have any questions about printing or resizing, feel free to message us — we are happy to help!</p>
+
+    </div>
+</section>
+
+<script>
+// FADE IN ON SCROLL
+const fades = document.querySelectorAll('.fade');
+window.addEventListener('scroll', () => {
+  fades.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 50) {
+      el.classList.add('show');
+    }
+  });
+});
+
+// SPARKLE CLICK EFFECT
+document.addEventListener('click', e => {
+  const sparkle = document.createElement('div');
+  sparkle.classList.add('sparkle');
+  sparkle.style.left = e.clientX + 'px';
+  sparkle.style.top = e.clientY + 'px';
+  document.body.appendChild(sparkle);
+
+  setTimeout(() => sparkle.remove(), 1000);
+});
+</script>
+
+<footer>
+<p>© 2026 Kawaii Paws Studio Shop • Made with 💖</p>
+</footer>
+
+</body>
+</html>
